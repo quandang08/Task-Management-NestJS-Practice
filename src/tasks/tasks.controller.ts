@@ -3,5 +3,5 @@ import { TasksService } from './tasks.service';
 
 @Controller('tasks')
 export class TasksController {
-  constructor(taskService : TasksService) {}
+    constructor(private taskService: TasksService) {}
 }
